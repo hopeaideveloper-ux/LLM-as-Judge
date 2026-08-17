@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Category,Brand,Capacity,Price_INR,Features,Warranty_Years,Rating,Stock
+P001,Philips Air Fryer,Air Fryer,Philips,4.1 L,8499,Rapid Air Technology; Adjustable Temperature; Timer,2,4.6,25
+P002,Prestige Air Fryer,Air Fryer,Prestige,4.5 L,7299,Digital Display; Adjustable Temperature; 60-Minute Timer,2,4.4,18
+P003,Instant Vortex Air Fryer,Air Fryer,Instant,5.7 L,9999,EvenCrisp Technology; Digital Controls; 6 Presets,1,4.5,15
+P004,Havells Prolife Air Fryer,Air Fryer,Havells,4.0 L,6799,Air Fry Technology; Touch Control; Auto Shut-Off,2,4.3,20
+P005,Wonderchef Air Fryer,Air Fryer,Wonderchef,6.5 L,8490,Rapid Air Technology; Digital Touch Panel; 8 Presets,2,4.4,12
+P006,Philips Mixer Grinder,Mixer Grinder,Philips,750 W,4299,3 Stainless Steel Jars; Turbo Motor; Overload Protection,2,4.5,30
+P007,Prestige Mixer Grinder,Mixer Grinder,Prestige,750 W,3899,3 Jars; Powerful Motor; Speed Control,2,4.3,22
+P008,Havells Mixer Grinder,Mixer Grinder,Havells,1000 W,5499,4 Jars; Powerful Motor; Stainless Steel Blades,2,4.5,16
+P009,Butterfly Mixer Grinder,Mixer Grinder,Butterfly,750 W,3299,3 Jars; 3-Speed Control; Overload Protection,2,4.2,28
+P010,Bajaj Mixer Grinder,Mixer Grinder,Bajaj,500 W,2899,3 Jars; 3-Speed Control; Powerful Motor,2,4.1,35
+P011,Prestige Electric Kettle,Electric Kettle,Prestige,1.5 L,1499,Automatic Shut-Off; Stainless Steel Body; Boil-Dry Protection,1,4.4,40
+P012,Philips Electric Kettle,Electric Kettle,Philips,1.5 L,1799,Rapid Boiling; Auto Shut-Off; Water Level Indicator,2,4.6,32
+P013,Havells Electric Kettle,Electric Kettle,Havells,1.2 L,1699,Stainless Steel Body; Auto Shut-Off; LED Indicator,2,4.5,27
+P014,Bajaj Electric Kettle,Electric Kettle,Bajaj,1.8 L,1399,Fast Boiling; Auto Shut-Off; Cool-Touch Handle,2,4.2,38
+P015,Butterfly Electric Kettle,Electric Kettle,Butterfly,1.5 L,1299,Stainless Steel Body; Auto Shut-Off; 360-Degree Base,1,4.1,45
+P016,Prestige Induction Cooktop,Induction Cooktop,Prestige,1600 W,2499,Push Button Controls; Automatic Voltage Regulation; Timer,1,4.3,20
+P017,Philips Induction Cooktop,Induction Cooktop,Philips,2100 W,3299,Touch Controls; Power Saving; Auto Shut-Off,2,4.5,14
+P018,Havells Induction Cooktop,Induction Cooktop,Havells,2000 W,2899,Touch Control; Timer; Multiple Cooking Modes,2,4.4,17
+P019,Bajaj Induction Cooktop,Induction Cooktop,Bajaj,1800 W,2199,Push Button Control; Timer; Auto Shut-Off,1,4.1,24
+P020,Butterfly Induction Cooktop,Induction Cooktop,Butterfly,1800 W,2299,Digital Display; Timer; Multiple Cooking Functions,1,4.2,19
